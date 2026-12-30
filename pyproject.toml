@@ -1,0 +1,42 @@
+[build-system]
+requires = [
+    "setuptools>=68",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Bed-Leveling-Wizard"
+version = "0.2.6"
+description = "Plugin to aid in the process of manually leveling your bed."
+authors = [
+    { name = "jneilliii", email = "jneilliii+github@gmail.com" },
+]
+requires-python = ">=3.7,<4"
+dependencies = []
+dynamic = [
+    "license",
+]
+
+[project.entry-points."octoprint.plugin"]
+bedlevelingwizard = "octoprint_bedlevelingwizard"
+
+[project.urls]
+Homepage = "https://github.com/jneilliii/OctoPrint-BedLevelingWizard"
+
+[project.optional-dependencies]
+develop = [
+    "go-task-bin",
+]
+
+[project.readme]
+file = "README.md"
+content-type = "text/markdown"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = [
+    "octoprint_bedlevelingwizard",
+    "octoprint_bedlevelingwizard.*",
+]

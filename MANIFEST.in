@@ -2,3 +2,6 @@ include README.md
 recursive-include octoprint_BedLevelingWizard/templates *
 recursive-include octoprint_BedLevelingWizard/translations *
 recursive-include octoprint_BedLevelingWizard/static *
+recursive-include octoprint_bedlevelingwizard/templates *
+recursive-include octoprint_bedlevelingwizard/translations *
+recursive-include octoprint_bedlevelingwizard/static *

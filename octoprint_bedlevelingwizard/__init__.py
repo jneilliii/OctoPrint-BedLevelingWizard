@@ -33,6 +33,9 @@ class BedlevelingwizardPlugin(octoprint.plugin.SettingsPlugin,
 
 	# ~~ TemplatePlugin mixin
 
+	def is_template_autoescaped(self):
+		return True
+
 	def get_template_configs(self):
 		return [
 			dict(type="sidebar", icon="arrows-alt"),
@@ -53,13 +56,13 @@ class BedlevelingwizardPlugin(octoprint.plugin.SettingsPlugin,
 				repo="OctoPrint-BedLevelingWizard",
 				current=self._plugin_version,
 				stable_branch=dict(
-					name="Stable", branch="master", comittish=["master"]
+					name="Stable", branch="master", commitish=["master"]
 				),
 				prerelease_branches=[
 					dict(
 						name="Release Candidate",
 						branch="rc",
-						comittish=["rc", "master"],
+						commitish=["rc", "master"],
 					)
 				],
 
